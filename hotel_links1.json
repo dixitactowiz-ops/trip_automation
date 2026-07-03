@@ -1,0 +1,2962 @@
+[
+    {
+        "hotel_id": "22786824",
+        "hotel_name": "Hotel Aroma Executive",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22786824"
+    },
+    {
+        "hotel_id": "79788055",
+        "hotel_name": "Sibaya Beach Resort, Morjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=79788055"
+    },
+    {
+        "hotel_id": "6647636",
+        "hotel_name": "Fortune Miramar, Goa - Member ITC Hotels' Group",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6647636"
+    },
+    {
+        "hotel_id": "6137139",
+        "hotel_name": "Fairfield by Marriott Goa Anjuna",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6137139"
+    },
+    {
+        "hotel_id": "3043143",
+        "hotel_name": "The Acacia Hotel & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3043143"
+    },
+    {
+        "hotel_id": "10744523",
+        "hotel_name": "Larisa Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10744523"
+    },
+    {
+        "hotel_id": "3003701",
+        "hotel_name": "Turtle Beach Resort - Morjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3003701"
+    },
+    {
+        "hotel_id": "10123906",
+        "hotel_name": "Hotel Rajdhani",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10123906"
+    },
+    {
+        "hotel_id": "126215000",
+        "hotel_name": "The Evren, Vagator - SLH | A Small Luxury Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=126215000"
+    },
+    {
+        "hotel_id": "21828639",
+        "hotel_name": "Stone Wood Resort, Mandrem",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=21828639"
+    },
+    {
+        "hotel_id": "7385332",
+        "hotel_name": "Village Susegat Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7385332"
+    },
+    {
+        "hotel_id": "106427001",
+        "hotel_name": "Storii by ITC Hotels Moira Riviera",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106427001"
+    },
+    {
+        "hotel_id": "763702",
+        "hotel_name": "Marbela Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=763702"
+    },
+    {
+        "hotel_id": "3290279",
+        "hotel_name": "Ronil Goa - a Jdv by Hyatt Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3290279"
+    },
+    {
+        "hotel_id": "113858846",
+        "hotel_name": "The Astor - All Suites Hotel Candolim Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=113858846"
+    },
+    {
+        "hotel_id": "764278",
+        "hotel_name": "Vivanta Goa, Panaji",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764278"
+    },
+    {
+        "hotel_id": "764454",
+        "hotel_name": "Hotel Colva Kinara",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764454"
+    },
+    {
+        "hotel_id": "114750668",
+        "hotel_name": "Kamah, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114750668"
+    },
+    {
+        "hotel_id": "771483",
+        "hotel_name": "Pride Sun Village Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771483"
+    },
+    {
+        "hotel_id": "771343",
+        "hotel_name": "Resort Terra Paraiso",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771343"
+    },
+    {
+        "hotel_id": "764471",
+        "hotel_name": "Heritage Village Resort & Spa Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764471"
+    },
+    {
+        "hotel_id": "108940754",
+        "hotel_name": "Stone Wood Beach Resort, Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=108940754"
+    },
+    {
+        "hotel_id": "83273193",
+        "hotel_name": "De Mandarin Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=83273193"
+    },
+    {
+        "hotel_id": "112371683",
+        "hotel_name": "Hyatt Place Goa Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=112371683"
+    },
+    {
+        "hotel_id": "764259",
+        "hotel_name": "The Fern Residency, Miramar",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764259"
+    },
+    {
+        "hotel_id": "103698139",
+        "hotel_name": "The Fern Habitat Goa, Candolim, Series by Marriott",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=103698139"
+    },
+    {
+        "hotel_id": "96141847",
+        "hotel_name": "Mayfair on Sea, Morjim Beach, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=96141847"
+    },
+    {
+        "hotel_id": "3701741",
+        "hotel_name": "La Maison by Dia Hotels and Homes",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3701741"
+    },
+    {
+        "hotel_id": "3136509",
+        "hotel_name": "The Orchid Passaros Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3136509"
+    },
+    {
+        "hotel_id": "6404498",
+        "hotel_name": "Park Regis Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6404498"
+    },
+    {
+        "hotel_id": "78243161",
+        "hotel_name": "Radisson Resort Goa Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=78243161"
+    },
+    {
+        "hotel_id": "6264754",
+        "hotel_name": "La Sunila Suites & Villas by Wsi, Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6264754"
+    },
+    {
+        "hotel_id": "111551789",
+        "hotel_name": "Boho by the Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=111551789"
+    },
+    {
+        "hotel_id": "1256342",
+        "hotel_name": "The Hawaii Comforts",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=1256342"
+    },
+    {
+        "hotel_id": "3792605",
+        "hotel_name": "Stone Wood Riverfront Resort, Siolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3792605"
+    },
+    {
+        "hotel_id": "771471",
+        "hotel_name": "Fortune Resort Benaulim Goa - Member ITC Hotels' Group",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771471"
+    },
+    {
+        "hotel_id": "3727828",
+        "hotel_name": "Hotel Grande Delmon",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3727828"
+    },
+    {
+        "hotel_id": "110620581",
+        "hotel_name": "Citadines Arpora Nagoa Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=110620581"
+    },
+    {
+        "hotel_id": "54113738",
+        "hotel_name": "Resort the Lohias, Goa Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=54113738"
+    },
+    {
+        "hotel_id": "6532286",
+        "hotel_name": "Swati Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6532286"
+    },
+    {
+        "hotel_id": "6349397",
+        "hotel_name": "Lemon Tree Hotel Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6349397"
+    },
+    {
+        "hotel_id": "112828675",
+        "hotel_name": "Ibis Styles Goa Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=112828675"
+    },
+    {
+        "hotel_id": "124044380",
+        "hotel_name": "Ginger Goa Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124044380"
+    },
+    {
+        "hotel_id": "100382898",
+        "hotel_name": "Regenta Central Imperial Candolim Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=100382898"
+    },
+    {
+        "hotel_id": "3139864",
+        "hotel_name": "Neelams the Grand Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3139864"
+    },
+    {
+        "hotel_id": "102312486",
+        "hotel_name": "Golden Tulip Goa, Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=102312486"
+    },
+    {
+        "hotel_id": "58042232",
+        "hotel_name": "The Fern Residency Calangute-Baga, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=58042232"
+    },
+    {
+        "hotel_id": "5633873",
+        "hotel_name": "Hyatt Centric Candolim Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=5633873"
+    },
+    {
+        "hotel_id": "2070646",
+        "hotel_name": "Park Inn by Radisson Goa Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=2070646"
+    },
+    {
+        "hotel_id": "764299",
+        "hotel_name": "The Crown Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764299"
+    },
+    {
+        "hotel_id": "35072328",
+        "hotel_name": "The Acacia Morjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=35072328"
+    },
+    {
+        "hotel_id": "3136581",
+        "hotel_name": "Soul Vacation Resort and Spa,Colva",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3136581"
+    },
+    {
+        "hotel_id": "5931414",
+        "hotel_name": "Ibis Styles Goa Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=5931414"
+    },
+    {
+        "hotel_id": "38411001",
+        "hotel_name": "Nanu Resort & Spa, Arambol",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=38411001"
+    },
+    {
+        "hotel_id": "771290",
+        "hotel_name": "Acron Candolim Regina",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771290"
+    },
+    {
+        "hotel_id": "47426410",
+        "hotel_name": "Sobit Sarovar Portico",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=47426410"
+    },
+    {
+        "hotel_id": "16016129",
+        "hotel_name": "Surya Kiran Heritage Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=16016129"
+    },
+    {
+        "hotel_id": "13667950",
+        "hotel_name": "Treebo Sunheads",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=13667950"
+    },
+    {
+        "hotel_id": "771260",
+        "hotel_name": "Golden Tulip Goa Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771260"
+    },
+    {
+        "hotel_id": "21838691",
+        "hotel_name": "DoubleTree by Hilton Goa - Panaji",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=21838691"
+    },
+    {
+        "hotel_id": "90803493",
+        "hotel_name": "Vega - A Boutique Hotel by Lotus Leaf Hotels",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=90803493"
+    },
+    {
+        "hotel_id": "3032360",
+        "hotel_name": "Ginger Dona Paula, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3032360"
+    },
+    {
+        "hotel_id": "3679896",
+        "hotel_name": "Kenilworth Resort & Spa, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3679896"
+    },
+    {
+        "hotel_id": "3904863",
+        "hotel_name": "Kesarval The Fern Goa, Verna, Series by Marriott",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3904863"
+    },
+    {
+        "hotel_id": "771392",
+        "hotel_name": "The Park Calangute Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771392"
+    },
+    {
+        "hotel_id": "123813560",
+        "hotel_name": "Meritas Auberge Calangute Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123813560"
+    },
+    {
+        "hotel_id": "125217140",
+        "hotel_name": "Mela By HALF",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125217140"
+    },
+    {
+        "hotel_id": "82248129",
+        "hotel_name": "Amoravida by 7 Apple Resorts, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=82248129"
+    },
+    {
+        "hotel_id": "3163655",
+        "hotel_name": "Lazy Lagoon, Baga A Lemon Tree Resort, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3163655"
+    },
+    {
+        "hotel_id": "88774802",
+        "hotel_name": "Amadi Beach Front Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=88774802"
+    },
+    {
+        "hotel_id": "114245216",
+        "hotel_name": "Grand Mercure Goa Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114245216"
+    },
+    {
+        "hotel_id": "2700605",
+        "hotel_name": "Radisson Goa Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=2700605"
+    },
+    {
+        "hotel_id": "771448",
+        "hotel_name": "Casa de Goa - Boutique Resort - Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771448"
+    },
+    {
+        "hotel_id": "112951577",
+        "hotel_name": "Last Minute Trip Hostel Morjim-by the Sea",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=112951577"
+    },
+    {
+        "hotel_id": "6255853",
+        "hotel_name": "La-Paz Gardens Beacon Hotel - Vasco da Gama Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6255853"
+    },
+    {
+        "hotel_id": "771332",
+        "hotel_name": "The LaLiT Golf & Spa Resort Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771332"
+    },
+    {
+        "hotel_id": "3727880",
+        "hotel_name": "Stone Water Eco Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3727880"
+    },
+    {
+        "hotel_id": "3418662",
+        "hotel_name": "Ticlo Resorts",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3418662"
+    },
+    {
+        "hotel_id": "6213710",
+        "hotel_name": "The Grand Leoney Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6213710"
+    },
+    {
+        "hotel_id": "133461507",
+        "hotel_name": "Hilton Garden Inn Goa Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133461507"
+    },
+    {
+        "hotel_id": "15785354",
+        "hotel_name": "White Wood Resort by Stone Wood Hotels",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=15785354"
+    },
+    {
+        "hotel_id": "128117551",
+        "hotel_name": "Lemon Tree Hotel Arpora Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=128117551"
+    },
+    {
+        "hotel_id": "26439967",
+        "hotel_name": "Nanu Resort - Arambol",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=26439967"
+    },
+    {
+        "hotel_id": "106737914",
+        "hotel_name": "The Yellow House, Goa - Ihcl SeleQtions",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106737914"
+    },
+    {
+        "hotel_id": "91285641",
+        "hotel_name": "Garden Villa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=91285641"
+    },
+    {
+        "hotel_id": "59018247",
+        "hotel_name": "3102bce - A Vedic Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=59018247"
+    },
+    {
+        "hotel_id": "771307",
+        "hotel_name": "O Hotel Goa, Candolim Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771307"
+    },
+    {
+        "hotel_id": "11072805",
+        "hotel_name": "BloomSuites l Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=11072805"
+    },
+    {
+        "hotel_id": "132113762",
+        "hotel_name": "Aqua Wave by YogiTree Hotels",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132113762"
+    },
+    {
+        "hotel_id": "68547993",
+        "hotel_name": "YU Hotel Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=68547993"
+    },
+    {
+        "hotel_id": "771291",
+        "hotel_name": "Whispering Palms Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771291"
+    },
+    {
+        "hotel_id": "29994619",
+        "hotel_name": "The Postcard Cuelim, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=29994619"
+    },
+    {
+        "hotel_id": "21846471",
+        "hotel_name": "Andores Resort and Spa - Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=21846471"
+    },
+    {
+        "hotel_id": "3032205",
+        "hotel_name": "Novotel Goa Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3032205"
+    },
+    {
+        "hotel_id": "759643",
+        "hotel_name": "Sea View Holiday Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=759643"
+    },
+    {
+        "hotel_id": "11025725",
+        "hotel_name": "Le Méridien Goa, Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=11025725"
+    },
+    {
+        "hotel_id": "125206469",
+        "hotel_name": "Vilmaris Luxury Hotel in Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125206469"
+    },
+    {
+        "hotel_id": "102535518",
+        "hotel_name": "Renest Calangute Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=102535518"
+    },
+    {
+        "hotel_id": "2192536",
+        "hotel_name": "Holiday Inn Resort GOA by IHG",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=2192536"
+    },
+    {
+        "hotel_id": "31530572",
+        "hotel_name": "Coastal Stays Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=31530572"
+    },
+    {
+        "hotel_id": "6264663",
+        "hotel_name": "Cavala the Seaside Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6264663"
+    },
+    {
+        "hotel_id": "771486",
+        "hotel_name": "Resort Rio",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771486"
+    },
+    {
+        "hotel_id": "131526118",
+        "hotel_name": "Goya Gate Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=131526118"
+    },
+    {
+        "hotel_id": "113416930",
+        "hotel_name": "Sashas Holiday Village",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=113416930"
+    },
+    {
+        "hotel_id": "7036029",
+        "hotel_name": "The Eternal Wave by Krish Retreat",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7036029"
+    },
+    {
+        "hotel_id": "771327",
+        "hotel_name": "Trishvam Palolem Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771327"
+    },
+    {
+        "hotel_id": "3648834",
+        "hotel_name": "Hospedaria Abrigo de Botelho",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3648834"
+    },
+    {
+        "hotel_id": "3688273",
+        "hotel_name": "Hotel Campal",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3688273"
+    },
+    {
+        "hotel_id": "764154",
+        "hotel_name": "Beleza by the Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764154"
+    },
+    {
+        "hotel_id": "61485805",
+        "hotel_name": "Holiday Inn GOA CANDOLIM by IHG",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=61485805"
+    },
+    {
+        "hotel_id": "10000877",
+        "hotel_name": "Aura Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10000877"
+    },
+    {
+        "hotel_id": "48529985",
+        "hotel_name": "Ginger Madgaon, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=48529985"
+    },
+    {
+        "hotel_id": "764209",
+        "hotel_name": "Meraden La Oasis",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764209"
+    },
+    {
+        "hotel_id": "771423",
+        "hotel_name": "Calux Joia Do Mar Resort - Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771423"
+    },
+    {
+        "hotel_id": "56764896",
+        "hotel_name": "Taj Cidade de Goa Horizon, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=56764896"
+    },
+    {
+        "hotel_id": "3447695",
+        "hotel_name": "La Vaiencia Beach Resort, Morjim Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3447695"
+    },
+    {
+        "hotel_id": "3162370",
+        "hotel_name": "Neelams the Glitz",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3162370"
+    },
+    {
+        "hotel_id": "110734636",
+        "hotel_name": "La Baga Beach Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=110734636"
+    },
+    {
+        "hotel_id": "100313842",
+        "hotel_name": "Om Shanti Residence",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=100313842"
+    },
+    {
+        "hotel_id": "47387721",
+        "hotel_name": "MansionHaus",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=47387721"
+    },
+    {
+        "hotel_id": "57822746",
+        "hotel_name": "Red Thread Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=57822746"
+    },
+    {
+        "hotel_id": "124396239",
+        "hotel_name": "Nazri the Verda Hotel, Arambol",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124396239"
+    },
+    {
+        "hotel_id": "3727879",
+        "hotel_name": "Bounty Yatra Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3727879"
+    },
+    {
+        "hotel_id": "120343415",
+        "hotel_name": "Courtyard Goa Colva",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=120343415"
+    },
+    {
+        "hotel_id": "47592401",
+        "hotel_name": "Grand Vatika Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=47592401"
+    },
+    {
+        "hotel_id": "132586264",
+        "hotel_name": "Zuna Stayz Morjim Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132586264"
+    },
+    {
+        "hotel_id": "104352628",
+        "hotel_name": "Hotel Sea Sapphire",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=104352628"
+    },
+    {
+        "hotel_id": "10625945",
+        "hotel_name": "De Baga Deck Comforts",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10625945"
+    },
+    {
+        "hotel_id": "133040553",
+        "hotel_name": "Coco 7 Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133040553"
+    },
+    {
+        "hotel_id": "771301",
+        "hotel_name": "Sonesta Inns Beach Resort - Candolim Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771301"
+    },
+    {
+        "hotel_id": "16032250",
+        "hotel_name": "Ziva Suites - A Botique Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=16032250"
+    },
+    {
+        "hotel_id": "11612854",
+        "hotel_name": "Pappi Chulo Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=11612854"
+    },
+    {
+        "hotel_id": "103945820",
+        "hotel_name": "The Byke Royal Pearl Anjuna",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=103945820"
+    },
+    {
+        "hotel_id": "113540317",
+        "hotel_name": "Olive Calangute Niwasa - by Embassy Group",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=113540317"
+    },
+    {
+        "hotel_id": "135012116",
+        "hotel_name": "Ivy Retreat Apartments, Baga, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=135012116"
+    },
+    {
+        "hotel_id": "92386386",
+        "hotel_name": "The Postcard Hideaway, Netravali Wildlife Sanctuary, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=92386386"
+    },
+    {
+        "hotel_id": "3157801",
+        "hotel_name": "TreeHouse Blue Hotel & Serviced Apartments",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3157801"
+    },
+    {
+        "hotel_id": "3084764",
+        "hotel_name": "Taj Fort Aguada Resort & Spa, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3084764"
+    },
+    {
+        "hotel_id": "4351699",
+        "hotel_name": "WelcomHeritage Panjim Pousada",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4351699"
+    },
+    {
+        "hotel_id": "127674115",
+        "hotel_name": "Sea Horizon Luxury Villas",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=127674115"
+    },
+    {
+        "hotel_id": "133257298",
+        "hotel_name": "Verano Hotel & Spa Arpora",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133257298"
+    },
+    {
+        "hotel_id": "3724731",
+        "hotel_name": "Granpa's Inn Hotel Bougainvillea",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3724731"
+    },
+    {
+        "hotel_id": "123320125",
+        "hotel_name": "Seclude Eco Cottages",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123320125"
+    },
+    {
+        "hotel_id": "114880613",
+        "hotel_name": "HALF HOTEL",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114880613"
+    },
+    {
+        "hotel_id": "132653382",
+        "hotel_name": "8fold by Larisa, Siolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132653382"
+    },
+    {
+        "hotel_id": "771428",
+        "hotel_name": "Resort de Coracao - Calangute , Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771428"
+    },
+    {
+        "hotel_id": "85469509",
+        "hotel_name": "Calangute Castle",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=85469509"
+    },
+    {
+        "hotel_id": "123256749",
+        "hotel_name": "Azara Beach House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123256749"
+    },
+    {
+        "hotel_id": "19676744",
+        "hotel_name": "Holiday Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=19676744"
+    },
+    {
+        "hotel_id": "3060522",
+        "hotel_name": "Marquis Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3060522"
+    },
+    {
+        "hotel_id": "3064625",
+        "hotel_name": "Sharanam Green Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3064625"
+    },
+    {
+        "hotel_id": "764116",
+        "hotel_name": "Jasminn Hotel - am Hotel Kollection",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764116"
+    },
+    {
+        "hotel_id": "112421489",
+        "hotel_name": "LohonoStays Estate de Escobar",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=112421489"
+    },
+    {
+        "hotel_id": "133927148",
+        "hotel_name": "Hotel Eagle Empire",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133927148"
+    },
+    {
+        "hotel_id": "21862169",
+        "hotel_name": "Ramatan Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=21862169"
+    },
+    {
+        "hotel_id": "15224139",
+        "hotel_name": "The Park Baga River Goa - Adults Only Property",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=15224139"
+    },
+    {
+        "hotel_id": "23165908",
+        "hotel_name": "Rio Boutique",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=23165908"
+    },
+    {
+        "hotel_id": "111846462",
+        "hotel_name": "Foxoso Aaristo Baga Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=111846462"
+    },
+    {
+        "hotel_id": "114354976",
+        "hotel_name": "Elements by Rosetta",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114354976"
+    },
+    {
+        "hotel_id": "133582002",
+        "hotel_name": "Hotel Royal Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133582002"
+    },
+    {
+        "hotel_id": "38435780",
+        "hotel_name": "Regenta Central North Goa, Arpora",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=38435780"
+    },
+    {
+        "hotel_id": "133762611",
+        "hotel_name": "DD Cottages Mandrem",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133762611"
+    },
+    {
+        "hotel_id": "117957196",
+        "hotel_name": "Grand Continent Anjuna A Sarovar Portico Affiliate Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117957196"
+    },
+    {
+        "hotel_id": "105448066",
+        "hotel_name": "De Garland Palolem - am Hotel Kollection",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=105448066"
+    },
+    {
+        "hotel_id": "2564226",
+        "hotel_name": "Alila Diwa Goa India",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=2564226"
+    },
+    {
+        "hotel_id": "91649869",
+        "hotel_name": "Koko Maya by Stone Wood, Morjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=91649869"
+    },
+    {
+        "hotel_id": "106443202",
+        "hotel_name": "Red Thread Morjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106443202"
+    },
+    {
+        "hotel_id": "3162469",
+        "hotel_name": "Marina Bay Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3162469"
+    },
+    {
+        "hotel_id": "114398247",
+        "hotel_name": "Hotel Southgate Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114398247"
+    },
+    {
+        "hotel_id": "3033274",
+        "hotel_name": "Hotel Meraden Opus",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3033274"
+    },
+    {
+        "hotel_id": "98974515",
+        "hotel_name": "Avataara Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=98974515"
+    },
+    {
+        "hotel_id": "117045038",
+        "hotel_name": "Regenta Place Vasco Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117045038"
+    },
+    {
+        "hotel_id": "92447202",
+        "hotel_name": "Ultimate Stay",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=92447202"
+    },
+    {
+        "hotel_id": "3064795",
+        "hotel_name": "Prainha Resort by the Sea",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3064795"
+    },
+    {
+        "hotel_id": "9898455",
+        "hotel_name": "Dunhill Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9898455"
+    },
+    {
+        "hotel_id": "47636184",
+        "hotel_name": "Rosetum Anjuna Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=47636184"
+    },
+    {
+        "hotel_id": "7075812",
+        "hotel_name": "THE FLORA GRAND",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7075812"
+    },
+    {
+        "hotel_id": "92032664",
+        "hotel_name": "Maargit Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=92032664"
+    },
+    {
+        "hotel_id": "10063629",
+        "hotel_name": "Sakina guest house",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10063629"
+    },
+    {
+        "hotel_id": "71666753",
+        "hotel_name": "Casa Dos Rebelos",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=71666753"
+    },
+    {
+        "hotel_id": "758904",
+        "hotel_name": "The Windflower Resorts and Spa Varca Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=758904"
+    },
+    {
+        "hotel_id": "9946323",
+        "hotel_name": "Shaan Coco Palms Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9946323"
+    },
+    {
+        "hotel_id": "11107408",
+        "hotel_name": "Kay's Riverview Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=11107408"
+    },
+    {
+        "hotel_id": "3153575",
+        "hotel_name": "Calangute Towers - am Hotel Kollection",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3153575"
+    },
+    {
+        "hotel_id": "7010553",
+        "hotel_name": "Antara Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7010553"
+    },
+    {
+        "hotel_id": "764452",
+        "hotel_name": "Graciano Cottages",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764452"
+    },
+    {
+        "hotel_id": "132909695",
+        "hotel_name": "Renaissance Goa Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132909695"
+    },
+    {
+        "hotel_id": "99282798",
+        "hotel_name": "Neo Villas at Vagator by Goaround Homes",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=99282798"
+    },
+    {
+        "hotel_id": "104337467",
+        "hotel_name": "Richmonde Ananta Elite",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=104337467"
+    },
+    {
+        "hotel_id": "120149900",
+        "hotel_name": "Harbor Court, Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=120149900"
+    },
+    {
+        "hotel_id": "23782221",
+        "hotel_name": "Hotel Bom Sucesso, Candolim Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=23782221"
+    },
+    {
+        "hotel_id": "10929852",
+        "hotel_name": "Eros Boutique Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10929852"
+    },
+    {
+        "hotel_id": "53918115",
+        "hotel_name": "Passions de Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=53918115"
+    },
+    {
+        "hotel_id": "9259006",
+        "hotel_name": "Fort Tiracol Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9259006"
+    },
+    {
+        "hotel_id": "9027607",
+        "hotel_name": "Fiesta Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9027607"
+    },
+    {
+        "hotel_id": "109068046",
+        "hotel_name": "White Pearl Suites by Rosetum",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=109068046"
+    },
+    {
+        "hotel_id": "7388326",
+        "hotel_name": "Sinq Edge",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7388326"
+    },
+    {
+        "hotel_id": "764281",
+        "hotel_name": "WelcomHeritage Panjim Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764281"
+    },
+    {
+        "hotel_id": "132794097",
+        "hotel_name": "Zulley Eco Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132794097"
+    },
+    {
+        "hotel_id": "6697076",
+        "hotel_name": "Lotus Sutra",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6697076"
+    },
+    {
+        "hotel_id": "89948433",
+        "hotel_name": "Fairfield by Marriott Goa Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=89948433"
+    },
+    {
+        "hotel_id": "100622339",
+        "hotel_name": "La Vera Boutique Hotel, Mandrem",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=100622339"
+    },
+    {
+        "hotel_id": "123797223",
+        "hotel_name": "Miros Goa - Formerly Imperial Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123797223"
+    },
+    {
+        "hotel_id": "3157326",
+        "hotel_name": "Royal Heritage Resort, Goa - 3 Minutes to Calangute Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3157326"
+    },
+    {
+        "hotel_id": "764292",
+        "hotel_name": "Ginger Goa, Panjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764292"
+    },
+    {
+        "hotel_id": "764272",
+        "hotel_name": "Taj Cidade de Goa Heritage, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764272"
+    },
+    {
+        "hotel_id": "7322550",
+        "hotel_name": "Palm Grove Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7322550"
+    },
+    {
+        "hotel_id": "123875621",
+        "hotel_name": "Jingle Tree Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123875621"
+    },
+    {
+        "hotel_id": "3461851",
+        "hotel_name": "Grandeur de Sanchi- Luxury Beach Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3461851"
+    },
+    {
+        "hotel_id": "759654",
+        "hotel_name": "Cochichos Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=759654"
+    },
+    {
+        "hotel_id": "114989520",
+        "hotel_name": "Azora by Ayatana, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114989520"
+    },
+    {
+        "hotel_id": "10000480",
+        "hotel_name": "Saudades Homestays",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10000480"
+    },
+    {
+        "hotel_id": "102571487",
+        "hotel_name": "The Verda de Miranda Resort Morjim North Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=102571487"
+    },
+    {
+        "hotel_id": "80980913",
+        "hotel_name": "Candolim Sands",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=80980913"
+    },
+    {
+        "hotel_id": "102302849",
+        "hotel_name": "Nalanda Retreat Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=102302849"
+    },
+    {
+        "hotel_id": "771339",
+        "hotel_name": "Renzo's Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771339"
+    },
+    {
+        "hotel_id": "123351352",
+        "hotel_name": "Respira Villaas",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123351352"
+    },
+    {
+        "hotel_id": "108863637",
+        "hotel_name": "Neemrana's Three Waters",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=108863637"
+    },
+    {
+        "hotel_id": "102605560",
+        "hotel_name": "The House of Brothers",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=102605560"
+    },
+    {
+        "hotel_id": "764221",
+        "hotel_name": "Laguna Anjuna",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764221"
+    },
+    {
+        "hotel_id": "12149548",
+        "hotel_name": "Sur la Mer",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=12149548"
+    },
+    {
+        "hotel_id": "106370825",
+        "hotel_name": "Casa de Alnena",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106370825"
+    },
+    {
+        "hotel_id": "83249661",
+        "hotel_name": "Amara Oceanfront Resort and Club",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=83249661"
+    },
+    {
+        "hotel_id": "1625703",
+        "hotel_name": "Paradise Village Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=1625703"
+    },
+    {
+        "hotel_id": "21907446",
+        "hotel_name": "Henry's Place",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=21907446"
+    },
+    {
+        "hotel_id": "11026079",
+        "hotel_name": "SAL Riviera",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=11026079"
+    },
+    {
+        "hotel_id": "9999141",
+        "hotel_name": "Hotel Mary Joey Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9999141"
+    },
+    {
+        "hotel_id": "10751446",
+        "hotel_name": "TreeHouse Neptune",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10751446"
+    },
+    {
+        "hotel_id": "7066479",
+        "hotel_name": "Hotel Citrus Prime Candolm, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7066479"
+    },
+    {
+        "hotel_id": "24143383",
+        "hotel_name": "Hotel Grace Majestic",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=24143383"
+    },
+    {
+        "hotel_id": "3162375",
+        "hotel_name": "Sinq Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3162375"
+    },
+    {
+        "hotel_id": "133722622",
+        "hotel_name": "Radha House Siolim A Boutique Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133722622"
+    },
+    {
+        "hotel_id": "114657925",
+        "hotel_name": "Makarios Boutique Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114657925"
+    },
+    {
+        "hotel_id": "22787128",
+        "hotel_name": "Famafa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22787128"
+    },
+    {
+        "hotel_id": "106737912",
+        "hotel_name": "Gostops Goa, Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106737912"
+    },
+    {
+        "hotel_id": "10044663",
+        "hotel_name": "Hotel 7Seas by Solara Hospitality",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10044663"
+    },
+    {
+        "hotel_id": "125068750",
+        "hotel_name": "Aranya Abode",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125068750"
+    },
+    {
+        "hotel_id": "69458096",
+        "hotel_name": "Aaria Hills",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=69458096"
+    },
+    {
+        "hotel_id": "105898596",
+        "hotel_name": "Summit Calangute Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=105898596"
+    },
+    {
+        "hotel_id": "129979733",
+        "hotel_name": "Jangala Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=129979733"
+    },
+    {
+        "hotel_id": "127242195",
+        "hotel_name": "Lykke Suites- 2-min Drive to Colva Beach-By Goan Felicidade Hospitality PVT LTD",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=127242195"
+    },
+    {
+        "hotel_id": "52935805",
+        "hotel_name": "Bells Beach Resort , A Unit of Resort de Balneaire",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=52935805"
+    },
+    {
+        "hotel_id": "51778006",
+        "hotel_name": "Hotel City Garden",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=51778006"
+    },
+    {
+        "hotel_id": "771443",
+        "hotel_name": "Resort Primo BOM Terra Verde",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771443"
+    },
+    {
+        "hotel_id": "101935403",
+        "hotel_name": "Babu Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=101935403"
+    },
+    {
+        "hotel_id": "96141862",
+        "hotel_name": "FigHouse",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=96141862"
+    },
+    {
+        "hotel_id": "113031421",
+        "hotel_name": "Ramada by Wyndham Goa Arpora",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=113031421"
+    },
+    {
+        "hotel_id": "9517715",
+        "hotel_name": "Adilson Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9517715"
+    },
+    {
+        "hotel_id": "121664407",
+        "hotel_name": "Hibis Beach Resort - Ashwem, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=121664407"
+    },
+    {
+        "hotel_id": "46315929",
+        "hotel_name": "Hotel Laxmi Empire",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=46315929"
+    },
+    {
+        "hotel_id": "6528913",
+        "hotel_name": "Villa Ikebana",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6528913"
+    },
+    {
+        "hotel_id": "134403080",
+        "hotel_name": "Casa Arvona",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134403080"
+    },
+    {
+        "hotel_id": "9025824",
+        "hotel_name": "TreeHouse Nova",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9025824"
+    },
+    {
+        "hotel_id": "132927960",
+        "hotel_name": "Hipnoetic Goa -Private Pool Cottages",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132927960"
+    },
+    {
+        "hotel_id": "42133062",
+        "hotel_name": "Di Casa Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=42133062"
+    },
+    {
+        "hotel_id": "13680321",
+        "hotel_name": "Riva Gold Coast",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=13680321"
+    },
+    {
+        "hotel_id": "10733867",
+        "hotel_name": "Hotel Rezo's",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10733867"
+    },
+    {
+        "hotel_id": "10741317",
+        "hotel_name": "Mayem Lake View",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10741317"
+    },
+    {
+        "hotel_id": "21827721",
+        "hotel_name": "Hotel Jyoti Plaza",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=21827721"
+    },
+    {
+        "hotel_id": "3722589",
+        "hotel_name": "The Baga Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3722589"
+    },
+    {
+        "hotel_id": "771308",
+        "hotel_name": "Radisson Resort Goa Cavelossim Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771308"
+    },
+    {
+        "hotel_id": "29903962",
+        "hotel_name": "Patnem Palolem Beach Park Appt",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=29903962"
+    },
+    {
+        "hotel_id": "118833218",
+        "hotel_name": "The Social Stays Goa, Morjim Formerly ArtBuzz",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=118833218"
+    },
+    {
+        "hotel_id": "81436070",
+        "hotel_name": "Rosastays North Goa Rosa Kuber Mandovi",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=81436070"
+    },
+    {
+        "hotel_id": "764183",
+        "hotel_name": "Bambolim Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764183"
+    },
+    {
+        "hotel_id": "133832261",
+        "hotel_name": "Spark by Hilton Goa Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133832261"
+    },
+    {
+        "hotel_id": "114108568",
+        "hotel_name": "Silva Heritage Resort Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114108568"
+    },
+    {
+        "hotel_id": "49490347",
+        "hotel_name": "Surya Kiran Porvorim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=49490347"
+    },
+    {
+        "hotel_id": "3689650",
+        "hotel_name": "Boshan Hotels",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3689650"
+    },
+    {
+        "hotel_id": "9506492",
+        "hotel_name": "Vasco Residency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9506492"
+    },
+    {
+        "hotel_id": "11221292",
+        "hotel_name": "Hotel Sea Sapphire",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=11221292"
+    },
+    {
+        "hotel_id": "48677579",
+        "hotel_name": "Royale Exotica, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=48677579"
+    },
+    {
+        "hotel_id": "83249289",
+        "hotel_name": "Kamat's Hilltop Leisure",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=83249289"
+    },
+    {
+        "hotel_id": "771469",
+        "hotel_name": "Santiago Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771469"
+    },
+    {
+        "hotel_id": "10022710",
+        "hotel_name": "Secret Garden",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10022710"
+    },
+    {
+        "hotel_id": "771481",
+        "hotel_name": "Resorte Marinha Dourada",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771481"
+    },
+    {
+        "hotel_id": "3111810",
+        "hotel_name": "Beira Mar Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3111810"
+    },
+    {
+        "hotel_id": "77204515",
+        "hotel_name": "The Westin Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=77204515"
+    },
+    {
+        "hotel_id": "3156771",
+        "hotel_name": "Chalston Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3156771"
+    },
+    {
+        "hotel_id": "58269549",
+        "hotel_name": "Sairaj Beach Resort - Calangute Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=58269549"
+    },
+    {
+        "hotel_id": "133786056",
+        "hotel_name": "CasaMandrem",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133786056"
+    },
+    {
+        "hotel_id": "121052192",
+        "hotel_name": "Vistar Holidays",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=121052192"
+    },
+    {
+        "hotel_id": "47086493",
+        "hotel_name": "Anand Yoga Village",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=47086493"
+    },
+    {
+        "hotel_id": "103710013",
+        "hotel_name": "Prive by Whiteflower",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=103710013"
+    },
+    {
+        "hotel_id": "1519219",
+        "hotel_name": "Bogmallo Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=1519219"
+    },
+    {
+        "hotel_id": "97075969",
+        "hotel_name": "Coastal Pearl Hotel Miramar Panaji",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=97075969"
+    },
+    {
+        "hotel_id": "104585740",
+        "hotel_name": "Zone Connect by the Park Sangolda Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=104585740"
+    },
+    {
+        "hotel_id": "25362622",
+        "hotel_name": "Durga Resort Arambol Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=25362622"
+    },
+    {
+        "hotel_id": "10309432",
+        "hotel_name": "Castle House Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10309432"
+    },
+    {
+        "hotel_id": "117234934",
+        "hotel_name": "Kamat's Daffodil Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117234934"
+    },
+    {
+        "hotel_id": "47556681",
+        "hotel_name": "Hotel Regent Laguna",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=47556681"
+    },
+    {
+        "hotel_id": "80986380",
+        "hotel_name": "Palm Air by Goa Signature Stays",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=80986380"
+    },
+    {
+        "hotel_id": "103640465",
+        "hotel_name": "Hotel Kia Inn- Anjuna",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=103640465"
+    },
+    {
+        "hotel_id": "771407",
+        "hotel_name": "Calangute Grande",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771407"
+    },
+    {
+        "hotel_id": "124577395",
+        "hotel_name": "The Hosteller Goa, Mandrem",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124577395"
+    },
+    {
+        "hotel_id": "89778893",
+        "hotel_name": "Red Soil Cozy Cottages- Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=89778893"
+    },
+    {
+        "hotel_id": "131945431",
+        "hotel_name": "Aqua Bella Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=131945431"
+    },
+    {
+        "hotel_id": "771287",
+        "hotel_name": "Casablanca",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771287"
+    },
+    {
+        "hotel_id": "10133276",
+        "hotel_name": "Rococo Pelton Beach Resort Palolem Beach Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10133276"
+    },
+    {
+        "hotel_id": "4042136",
+        "hotel_name": "Margao Residency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4042136"
+    },
+    {
+        "hotel_id": "76548398",
+        "hotel_name": "Green Ambit the Calissa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=76548398"
+    },
+    {
+        "hotel_id": "106565778",
+        "hotel_name": "Adrista Divine Cottages",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106565778"
+    },
+    {
+        "hotel_id": "129971618",
+        "hotel_name": "Hotel Holiday Village",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=129971618"
+    },
+    {
+        "hotel_id": "130066547",
+        "hotel_name": "Brij Casa Susegad, Goa - An Indo-Portuguese Villa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=130066547"
+    },
+    {
+        "hotel_id": "70262578",
+        "hotel_name": "Club Mahindra Assonora",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=70262578"
+    },
+    {
+        "hotel_id": "3032781",
+        "hotel_name": "The Golden Crown Hotel & Spa, Colva",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3032781"
+    },
+    {
+        "hotel_id": "117192529",
+        "hotel_name": "Sand Tent Beach House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117192529"
+    },
+    {
+        "hotel_id": "112839893",
+        "hotel_name": "Casa Do Leão - Heritage Boutique Stay",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=112839893"
+    },
+    {
+        "hotel_id": "22801004",
+        "hotel_name": "Sinq Prive",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22801004"
+    },
+    {
+        "hotel_id": "99078772",
+        "hotel_name": "Evoke Premium Candolim North Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=99078772"
+    },
+    {
+        "hotel_id": "117834069",
+        "hotel_name": "Nyast Valley Resort by Autumleafs, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117834069"
+    },
+    {
+        "hotel_id": "89776698",
+        "hotel_name": "The Woodside Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=89776698"
+    },
+    {
+        "hotel_id": "124231526",
+        "hotel_name": "Olive Alidia Beach Resort by Embassy Group",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124231526"
+    },
+    {
+        "hotel_id": "764190",
+        "hotel_name": "Mykonos Blu",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764190"
+    },
+    {
+        "hotel_id": "7142073",
+        "hotel_name": "The Ocean Park Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7142073"
+    },
+    {
+        "hotel_id": "106701096",
+        "hotel_name": "De Lavender AC Hostel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106701096"
+    },
+    {
+        "hotel_id": "4357942",
+        "hotel_name": "19Belo Cabana",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4357942"
+    },
+    {
+        "hotel_id": "120163976",
+        "hotel_name": "Amorzito by Solitaire Stays",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=120163976"
+    },
+    {
+        "hotel_id": "125240318",
+        "hotel_name": "The Goan Bliss",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125240318"
+    },
+    {
+        "hotel_id": "130250724",
+        "hotel_name": "Asgard Apartments & Hotels",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=130250724"
+    },
+    {
+        "hotel_id": "4977277",
+        "hotel_name": "The Flora Residency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4977277"
+    },
+    {
+        "hotel_id": "99766107",
+        "hotel_name": "Gostops Plus Goa Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=99766107"
+    },
+    {
+        "hotel_id": "126909004",
+        "hotel_name": "The Regalia Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=126909004"
+    },
+    {
+        "hotel_id": "123970854",
+        "hotel_name": "Sere Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123970854"
+    },
+    {
+        "hotel_id": "15676725",
+        "hotel_name": "Resort Palmeiras Dourado",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=15676725"
+    },
+    {
+        "hotel_id": "114279470",
+        "hotel_name": "Bloom Hotel - Dona Paula",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114279470"
+    },
+    {
+        "hotel_id": "109513273",
+        "hotel_name": "Argo by Trance",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=109513273"
+    },
+    {
+        "hotel_id": "10174980",
+        "hotel_name": "Sao Domingos",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10174980"
+    },
+    {
+        "hotel_id": "9748551",
+        "hotel_name": "Hotel Panchsheel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9748551"
+    },
+    {
+        "hotel_id": "771297",
+        "hotel_name": "Aldeia Santa Rita - Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771297"
+    },
+    {
+        "hotel_id": "112839540",
+        "hotel_name": "Madpackers Goa Anjuna - Bar & Pool",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=112839540"
+    },
+    {
+        "hotel_id": "52675985",
+        "hotel_name": "Sharayu One",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=52675985"
+    },
+    {
+        "hotel_id": "9721095",
+        "hotel_name": "Rajbag Residency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9721095"
+    },
+    {
+        "hotel_id": "9434095",
+        "hotel_name": "The Four Leaf Clover",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9434095"
+    },
+    {
+        "hotel_id": "124255053",
+        "hotel_name": "Raya Resorts",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124255053"
+    },
+    {
+        "hotel_id": "117623556",
+        "hotel_name": "Krishna Seacoin",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117623556"
+    },
+    {
+        "hotel_id": "119617546",
+        "hotel_name": "D'Souza's Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=119617546"
+    },
+    {
+        "hotel_id": "3040512",
+        "hotel_name": "Sea Mist Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3040512"
+    },
+    {
+        "hotel_id": "3003698",
+        "hotel_name": "The Camelot Beach Resort - Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3003698"
+    },
+    {
+        "hotel_id": "3112007",
+        "hotel_name": "The HQ",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3112007"
+    },
+    {
+        "hotel_id": "71946494",
+        "hotel_name": "Majestic Eco Comforts",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=71946494"
+    },
+    {
+        "hotel_id": "114381056",
+        "hotel_name": "Azalea by Stone Wood Premier",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114381056"
+    },
+    {
+        "hotel_id": "133460926",
+        "hotel_name": "La Bela Casa Suites Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133460926"
+    },
+    {
+        "hotel_id": "10000243",
+        "hotel_name": "Maitree",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10000243"
+    },
+    {
+        "hotel_id": "9024189",
+        "hotel_name": "Silver Sands Serenity",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9024189"
+    },
+    {
+        "hotel_id": "114944137",
+        "hotel_name": "Relax Holiday Home",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114944137"
+    },
+    {
+        "hotel_id": "6276017",
+        "hotel_name": "Hotel Rajeshwar",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6276017"
+    },
+    {
+        "hotel_id": "29958821",
+        "hotel_name": "Acron Seaway Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=29958821"
+    },
+    {
+        "hotel_id": "99976240",
+        "hotel_name": "Divan Clarks Inn Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=99976240"
+    },
+    {
+        "hotel_id": "124428618",
+        "hotel_name": "Shree Rajeshwari Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124428618"
+    },
+    {
+        "hotel_id": "10091181",
+        "hotel_name": "Cocks Town",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10091181"
+    },
+    {
+        "hotel_id": "71496171",
+        "hotel_name": "Shanti Solitaire, Arpora",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=71496171"
+    },
+    {
+        "hotel_id": "100474792",
+        "hotel_name": "Kay's Calangute Resort Service Apartments",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=100474792"
+    },
+    {
+        "hotel_id": "14084943",
+        "hotel_name": "Lemonmint Svelton Manor",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=14084943"
+    },
+    {
+        "hotel_id": "10022707",
+        "hotel_name": "Indismart Woodbourne Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10022707"
+    },
+    {
+        "hotel_id": "83595650",
+        "hotel_name": "Cocos Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=83595650"
+    },
+    {
+        "hotel_id": "3728066",
+        "hotel_name": "Swimsea Beach Resort, A Beach Property",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3728066"
+    },
+    {
+        "hotel_id": "22786832",
+        "hotel_name": "Hotel Devdeep Porvorim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22786832"
+    },
+    {
+        "hotel_id": "125321339",
+        "hotel_name": "The Village Harmony by Red Rose",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125321339"
+    },
+    {
+        "hotel_id": "4976199",
+        "hotel_name": "Shining Sand Beach Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4976199"
+    },
+    {
+        "hotel_id": "103673384",
+        "hotel_name": "Kaabo Hostel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=103673384"
+    },
+    {
+        "hotel_id": "6319621",
+        "hotel_name": "Rendezvous Beach Resort Panjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6319621"
+    },
+    {
+        "hotel_id": "3041645",
+        "hotel_name": "Valentines Retreat- Near Candolim Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3041645"
+    },
+    {
+        "hotel_id": "70939354",
+        "hotel_name": "Trevon Hotels & Resorts Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=70939354"
+    },
+    {
+        "hotel_id": "3724808",
+        "hotel_name": "Palolem Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3724808"
+    },
+    {
+        "hotel_id": "4042133",
+        "hotel_name": "Hotel Grand Image Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4042133"
+    },
+    {
+        "hotel_id": "9025862",
+        "hotel_name": "All Seasons Guest House I Rooms & Dorms",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9025862"
+    },
+    {
+        "hotel_id": "101028106",
+        "hotel_name": "Pajaros Blu",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=101028106"
+    },
+    {
+        "hotel_id": "9728030",
+        "hotel_name": "Costatina - Agonda Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9728030"
+    },
+    {
+        "hotel_id": "57090533",
+        "hotel_name": "Arambol Lake Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=57090533"
+    },
+    {
+        "hotel_id": "114060721",
+        "hotel_name": "Orion Hotel by Balaji Hospitality",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114060721"
+    },
+    {
+        "hotel_id": "3085109",
+        "hotel_name": "Osborne Holiday Resorts",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3085109"
+    },
+    {
+        "hotel_id": "6404950",
+        "hotel_name": "Hotel Calangute Central",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6404950"
+    },
+    {
+        "hotel_id": "103685512",
+        "hotel_name": "The Hammock Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=103685512"
+    },
+    {
+        "hotel_id": "771398",
+        "hotel_name": "Estrela Do Mar Beach Resort - A Beach Property",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771398"
+    },
+    {
+        "hotel_id": "771408",
+        "hotel_name": "Hotel Seagull",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771408"
+    },
+    {
+        "hotel_id": "117145608",
+        "hotel_name": "Palmorama Retreat Home",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117145608"
+    },
+    {
+        "hotel_id": "133789033",
+        "hotel_name": "Sstella Empire Beach Resort Goa, a member of Radisson Individuals",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133789033"
+    },
+    {
+        "hotel_id": "84012403",
+        "hotel_name": "Sparv Aulakhs Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=84012403"
+    },
+    {
+        "hotel_id": "133404519",
+        "hotel_name": "Beachouse Beachfront Cottages and Suites",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133404519"
+    },
+    {
+        "hotel_id": "114398049",
+        "hotel_name": "Swimup - Suites with Private Pool , Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114398049"
+    },
+    {
+        "hotel_id": "132803053",
+        "hotel_name": "RK Homes Service Apartments",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132803053"
+    },
+    {
+        "hotel_id": "79516421",
+        "hotel_name": "Sea Breeze Sarovar Portico Varca Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=79516421"
+    },
+    {
+        "hotel_id": "771265",
+        "hotel_name": "Magnum Resorts- Near Candolim Beach, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771265"
+    },
+    {
+        "hotel_id": "22786759",
+        "hotel_name": "Hotel Z Square",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22786759"
+    },
+    {
+        "hotel_id": "28870646",
+        "hotel_name": "JP Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=28870646"
+    },
+    {
+        "hotel_id": "134113769",
+        "hotel_name": "Mayra Retreat",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134113769"
+    },
+    {
+        "hotel_id": "101927263",
+        "hotel_name": "Hotel the Classic Verna",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=101927263"
+    },
+    {
+        "hotel_id": "113551223",
+        "hotel_name": "Ramada by Wyndham Goa Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=113551223"
+    },
+    {
+        "hotel_id": "15316459",
+        "hotel_name": "Samira Sea View",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=15316459"
+    },
+    {
+        "hotel_id": "21832077",
+        "hotel_name": "Villa Mer",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=21832077"
+    },
+    {
+        "hotel_id": "9130685",
+        "hotel_name": "Resort Martins Siesta , A Portuguese Heritage Resort in Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9130685"
+    },
+    {
+        "hotel_id": "114843080",
+        "hotel_name": "Cuba Morjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114843080"
+    },
+    {
+        "hotel_id": "29893549",
+        "hotel_name": "Panjim Residency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=29893549"
+    },
+    {
+        "hotel_id": "38628004",
+        "hotel_name": "Cabo Serai",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=38628004"
+    },
+    {
+        "hotel_id": "124799525",
+        "hotel_name": "Beach villa Mandrem ocean with Seaview",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124799525"
+    },
+    {
+        "hotel_id": "23850170",
+        "hotel_name": "Okean de Goa Vagator",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=23850170"
+    },
+    {
+        "hotel_id": "6213383",
+        "hotel_name": "Calangute Residency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6213383"
+    },
+    {
+        "hotel_id": "132847020",
+        "hotel_name": "Wave Morjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132847020"
+    },
+    {
+        "hotel_id": "108840751",
+        "hotel_name": "White Key Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=108840751"
+    },
+    {
+        "hotel_id": "122091083",
+        "hotel_name": "Comfort Inn Elite",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=122091083"
+    },
+    {
+        "hotel_id": "104485198",
+        "hotel_name": "Sunpark Resort - 6 Mins Walk to Baga Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=104485198"
+    },
+    {
+        "hotel_id": "80987389",
+        "hotel_name": "De Lagom Comforts , Comfortable Rooms with Pool & Breakfast - Near Anjuna Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=80987389"
+    },
+    {
+        "hotel_id": "6274858",
+        "hotel_name": "Seasons Hotel & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6274858"
+    },
+    {
+        "hotel_id": "3174265",
+        "hotel_name": "Ruffles Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3174265"
+    },
+    {
+        "hotel_id": "120005977",
+        "hotel_name": "Fortune Select Candolim - Member ITC Hotel Group",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=120005977"
+    },
+    {
+        "hotel_id": "99282291",
+        "hotel_name": "Marcelo Place 3",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=99282291"
+    },
+    {
+        "hotel_id": "3293940",
+        "hotel_name": "The Baga Marina Beach Resort & Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3293940"
+    },
+    {
+        "hotel_id": "126555759",
+        "hotel_name": "Maashpi Hotel & Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=126555759"
+    },
+    {
+        "hotel_id": "10178002",
+        "hotel_name": "Viva Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10178002"
+    },
+    {
+        "hotel_id": "1519718",
+        "hotel_name": "The Tubki Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=1519718"
+    },
+    {
+        "hotel_id": "14957719",
+        "hotel_name": "Silent Waves",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=14957719"
+    },
+    {
+        "hotel_id": "124316949",
+        "hotel_name": "Casa Brilhante 4Br Private Pool Villa nr Assagao",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124316949"
+    },
+    {
+        "hotel_id": "5634955",
+        "hotel_name": "Zense Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=5634955"
+    },
+    {
+        "hotel_id": "10769591",
+        "hotel_name": "Athi Resorts",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10769591"
+    },
+    {
+        "hotel_id": "3111812",
+        "hotel_name": "Tangerine Boutique Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3111812"
+    },
+    {
+        "hotel_id": "106283976",
+        "hotel_name": "Indie Stays Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106283976"
+    },
+    {
+        "hotel_id": "61929770",
+        "hotel_name": "La Gracia Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=61929770"
+    },
+    {
+        "hotel_id": "88958070",
+        "hotel_name": "Hotel the Golden Sands",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=88958070"
+    },
+    {
+        "hotel_id": "22787581",
+        "hotel_name": "Hotel Kismat Mahal",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22787581"
+    },
+    {
+        "hotel_id": "53918000",
+        "hotel_name": "Cosmique Clarks Inn Suites Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=53918000"
+    },
+    {
+        "hotel_id": "122994600",
+        "hotel_name": "Little Yellow House • Insta: @little.yellow.house1943",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=122994600"
+    },
+    {
+        "hotel_id": "10099183",
+        "hotel_name": "Hotel Baga Bay",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10099183"
+    },
+    {
+        "hotel_id": "54554070",
+        "hotel_name": "De Amour Holidays",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=54554070"
+    },
+    {
+        "hotel_id": "131677456",
+        "hotel_name": "Perfectstayz Koko Maya 5 mins walk to beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=131677456"
+    },
+    {
+        "hotel_id": "132803426",
+        "hotel_name": "The Passport Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132803426"
+    },
+    {
+        "hotel_id": "117562864",
+        "hotel_name": "The Tanisi Hotels and Resorts, Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117562864"
+    },
+    {
+        "hotel_id": "14186745",
+        "hotel_name": "Coastal Suites Apart-Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=14186745"
+    },
+    {
+        "hotel_id": "131261643",
+        "hotel_name": "Cozy 1Br Apt in Siolim 3km to Uddo Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=131261643"
+    },
+    {
+        "hotel_id": "114108957",
+        "hotel_name": "Psygroover Rococco",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114108957"
+    },
+    {
+        "hotel_id": "12243521",
+        "hotel_name": "Sinon Baga Retreat",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=12243521"
+    },
+    {
+        "hotel_id": "122927289",
+        "hotel_name": "Rodrigues Residency Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=122927289"
+    },
+    {
+        "hotel_id": "105261995",
+        "hotel_name": "Casa Ahaana Resort Vagator, by Lavin Hotels",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=105261995"
+    },
+    {
+        "hotel_id": "91010421",
+        "hotel_name": "Dacha Arambol",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=91010421"
+    },
+    {
+        "hotel_id": "97208937",
+        "hotel_name": "27 Central Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=97208937"
+    },
+    {
+        "hotel_id": "132812393",
+        "hotel_name": "The Coral Reef",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132812393"
+    },
+    {
+        "hotel_id": "11133587",
+        "hotel_name": "Dimar Beach Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=11133587"
+    },
+    {
+        "hotel_id": "102834760",
+        "hotel_name": "Aveeno Resort Near Calangute and Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=102834760"
+    },
+    {
+        "hotel_id": "98008258",
+        "hotel_name": "Hotel Centro",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=98008258"
+    },
+    {
+        "hotel_id": "764269",
+        "hotel_name": "Hotel Park Plaza",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764269"
+    },
+    {
+        "hotel_id": "47399370",
+        "hotel_name": "Costa de Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=47399370"
+    },
+    {
+        "hotel_id": "9969832",
+        "hotel_name": "Travo Suites Panjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9969832"
+    },
+    {
+        "hotel_id": "771364",
+        "hotel_name": "The Golden Suites & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771364"
+    },
+    {
+        "hotel_id": "10573900",
+        "hotel_name": "Monarch Suites",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10573900"
+    },
+    {
+        "hotel_id": "98997103",
+        "hotel_name": "Hotel Candolim Aloft",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=98997103"
+    },
+    {
+        "hotel_id": "128089426",
+        "hotel_name": "Sai Sharad Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=128089426"
+    },
+    {
+        "hotel_id": "117056214",
+        "hotel_name": "Regenta Place Vasco",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117056214"
+    },
+    {
+        "hotel_id": "97208708",
+        "hotel_name": "Raj Samudra Hotel and Spa by Pspb Hospitality",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=97208708"
+    },
+    {
+        "hotel_id": "9502844",
+        "hotel_name": "Aguiar Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9502844"
+    },
+    {
+        "hotel_id": "110587472",
+        "hotel_name": "DhanRains Moonlight Retreat Cottages",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=110587472"
+    },
+    {
+        "hotel_id": "771435",
+        "hotel_name": "Sun City Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771435"
+    },
+    {
+        "hotel_id": "103692340",
+        "hotel_name": "Permanently Shut - Morjim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=103692340"
+    },
+    {
+        "hotel_id": "92699772",
+        "hotel_name": "Sia Signature Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=92699772"
+    },
+    {
+        "hotel_id": "133087141",
+        "hotel_name": "Modern 2BHK w Pool Access 5km to Coco Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133087141"
+    },
+    {
+        "hotel_id": "7864145",
+        "hotel_name": "De Grand Riviera",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=7864145"
+    },
+    {
+        "hotel_id": "111578864",
+        "hotel_name": "Lotusfeet Cottages, 100 Meters Odd from Morjim Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=111578864"
+    },
+    {
+        "hotel_id": "1519203",
+        "hotel_name": "Mayflower Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=1519203"
+    },
+    {
+        "hotel_id": "3064624",
+        "hotel_name": "Resort de Crossroads",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3064624"
+    },
+    {
+        "hotel_id": "123729746",
+        "hotel_name": "Deep International a Luxury Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123729746"
+    },
+    {
+        "hotel_id": "3040065",
+        "hotel_name": "TreeHouse Stamp",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3040065"
+    },
+    {
+        "hotel_id": "125197087",
+        "hotel_name": "Mama Lodging & Boarding",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125197087"
+    },
+    {
+        "hotel_id": "131650240",
+        "hotel_name": "Hotel Sai deep place - opp Tito's lane",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=131650240"
+    },
+    {
+        "hotel_id": "13670207",
+        "hotel_name": "Marquito's Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=13670207"
+    },
+    {
+        "hotel_id": "133834622",
+        "hotel_name": "TBK BALINESE",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133834622"
+    },
+    {
+        "hotel_id": "134195952",
+        "hotel_name": "Goa Villagio Hideaway",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134195952"
+    },
+    {
+        "hotel_id": "133959251",
+        "hotel_name": "Premium Hotel Canopy Stay Baga Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133959251"
+    },
+    {
+        "hotel_id": "10059153",
+        "hotel_name": "Westwood Residence Goa - the Boutique Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10059153"
+    },
+    {
+        "hotel_id": "133956105",
+        "hotel_name": "Casa Eternal Beach Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133956105"
+    },
+    {
+        "hotel_id": "133947972",
+        "hotel_name": "MIIA BELLA BEACH COTTAGE RESORT",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133947972"
+    },
+    {
+        "hotel_id": "129305011",
+        "hotel_name": "Modern 2BHK w Rooftop Pool 10 Mins Drive to Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=129305011"
+    },
+    {
+        "hotel_id": "133833042",
+        "hotel_name": "TBK VILLA VAGATOR   01",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133833042"
+    },
+    {
+        "hotel_id": "133130014",
+        "hotel_name": "stay a while India",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133130014"
+    },
+    {
+        "hotel_id": "22797117",
+        "hotel_name": "Candolim Beach Place",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22797117"
+    },
+    {
+        "hotel_id": "4156795",
+        "hotel_name": "Cupids Heaven Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4156795"
+    },
+    {
+        "hotel_id": "3033808",
+        "hotel_name": "La Grace Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3033808"
+    },
+    {
+        "hotel_id": "117540478",
+        "hotel_name": "Asta by Avim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=117540478"
+    },
+    {
+        "hotel_id": "126635659",
+        "hotel_name": "SinQ Anvaya",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=126635659"
+    },
+    {
+        "hotel_id": "130336815",
+        "hotel_name": "Omnia By The Sea",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=130336815"
+    },
+    {
+        "hotel_id": "124253970",
+        "hotel_name": "Vibes Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124253970"
+    },
+    {
+        "hotel_id": "132687673",
+        "hotel_name": "Villa AlexMarie guest house",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132687673"
+    },
+    {
+        "hotel_id": "106973955",
+        "hotel_name": "Metropolis Business Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106973955"
+    },
+    {
+        "hotel_id": "10120399",
+        "hotel_name": "Bhakti Kutir",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10120399"
+    },
+    {
+        "hotel_id": "132795098",
+        "hotel_name": "Hotel Shrinivas Residency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132795098"
+    },
+    {
+        "hotel_id": "134252552",
+        "hotel_name": "Elivaas 3 BHK with Private Pool and Gazebo | Terraces Villa Luxe",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134252552"
+    },
+    {
+        "hotel_id": "128009912",
+        "hotel_name": "The Leisure Cave Arambol Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=128009912"
+    },
+    {
+        "hotel_id": "125152334",
+        "hotel_name": "Tranquil Stay, Garden Estate - Palolem 1BHK Flat",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125152334"
+    },
+    {
+        "hotel_id": "116972199",
+        "hotel_name": "The Regal Luxury Boutique Stays",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=116972199"
+    },
+    {
+        "hotel_id": "22801569",
+        "hotel_name": "Calangute Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22801569"
+    },
+    {
+        "hotel_id": "122428238",
+        "hotel_name": "Hotel Menino Executive",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=122428238"
+    },
+    {
+        "hotel_id": "771479",
+        "hotel_name": "Resort Lagoa Azul",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771479"
+    },
+    {
+        "hotel_id": "49828361",
+        "hotel_name": "Villa Verediana",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=49828361"
+    },
+    {
+        "hotel_id": "100628282",
+        "hotel_name": "Santanas Wooden Cottages",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=100628282"
+    },
+    {
+        "hotel_id": "109398615",
+        "hotel_name": "The Sequeira Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=109398615"
+    },
+    {
+        "hotel_id": "95448727",
+        "hotel_name": "The Boho, Vagator Beach Goa Near Thalassa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=95448727"
+    },
+    {
+        "hotel_id": "13753667",
+        "hotel_name": "Leon Hide Out Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=13753667"
+    },
+    {
+        "hotel_id": "764127",
+        "hotel_name": "Coconut Grove Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764127"
+    },
+    {
+        "hotel_id": "3162377",
+        "hotel_name": "Nitya Resort, Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3162377"
+    },
+    {
+        "hotel_id": "105883804",
+        "hotel_name": "Seaway Inn Guesthouse",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=105883804"
+    },
+    {
+        "hotel_id": "134290946",
+        "hotel_name": "Villa Plume 4-BHK Pet-Friendly Villa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134290946"
+    },
+    {
+        "hotel_id": "61931099",
+        "hotel_name": "Peninsula Beach Resort, Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=61931099"
+    },
+    {
+        "hotel_id": "771315",
+        "hotel_name": "The Byke Old Anchor Beach Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771315"
+    },
+    {
+        "hotel_id": "123463221",
+        "hotel_name": "Casa de Amor - 5 Bedroom Luxurious Villa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123463221"
+    },
+    {
+        "hotel_id": "134291476",
+        "hotel_name": "Staymaster Solintra 2BHK A301",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134291476"
+    },
+    {
+        "hotel_id": "22775958",
+        "hotel_name": "Raj Exotic Palms",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22775958"
+    },
+    {
+        "hotel_id": "133834549",
+        "hotel_name": "TBK VILLA  VAGATOR 11",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133834549"
+    },
+    {
+        "hotel_id": "10721784",
+        "hotel_name": "Smiley Holidays Serviced Apartments",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10721784"
+    },
+    {
+        "hotel_id": "123967902",
+        "hotel_name": "Rio De Grande",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123967902"
+    },
+    {
+        "hotel_id": "133833027",
+        "hotel_name": "TBK VILLA VAGATOR  06",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133833027"
+    },
+    {
+        "hotel_id": "102430740",
+        "hotel_name": "Casa de Julio",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=102430740"
+    },
+    {
+        "hotel_id": "132407034",
+        "hotel_name": "Sarla Hotel Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132407034"
+    },
+    {
+        "hotel_id": "771282",
+        "hotel_name": "Godwin Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=771282"
+    },
+    {
+        "hotel_id": "764188",
+        "hotel_name": "The Tamarind Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764188"
+    },
+    {
+        "hotel_id": "22786992",
+        "hotel_name": "Casa Roiz Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=22786992"
+    },
+    {
+        "hotel_id": "127855010",
+        "hotel_name": "FabHotel Manoshanti - Nr. Big Daddy Casino",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=127855010"
+    },
+    {
+        "hotel_id": "83292757",
+        "hotel_name": "Martins Crest",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=83292757"
+    },
+    {
+        "hotel_id": "15780082",
+        "hotel_name": "Blue Marine Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=15780082"
+    },
+    {
+        "hotel_id": "125749409",
+        "hotel_name": "Cottages in Arambol close to Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125749409"
+    },
+    {
+        "hotel_id": "114782014",
+        "hotel_name": "Shraddha Luxury Room",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114782014"
+    },
+    {
+        "hotel_id": "116971106",
+        "hotel_name": "The Mayfield Boutique Hotel,Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=116971106"
+    },
+    {
+        "hotel_id": "132685454",
+        "hotel_name": "Palmarinha De Goa unit of GKP Real Estat",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132685454"
+    },
+    {
+        "hotel_id": "111883424",
+        "hotel_name": "Hue Guh the Porto Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=111883424"
+    },
+    {
+        "hotel_id": "124555096",
+        "hotel_name": "acanoa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124555096"
+    },
+    {
+        "hotel_id": "92512837",
+        "hotel_name": "Lillywoods Zac Beach Resort, Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=92512837"
+    },
+    {
+        "hotel_id": "109257358",
+        "hotel_name": "La Sea Vue",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=109257358"
+    },
+    {
+        "hotel_id": "86112328",
+        "hotel_name": "Lushy Days Palm Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=86112328"
+    },
+    {
+        "hotel_id": "6467439",
+        "hotel_name": "Olive Zip Calangute Mira by Embassy Group",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6467439"
+    },
+    {
+        "hotel_id": "123821837",
+        "hotel_name": "The Hosteller Goa, Old Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=123821837"
+    },
+    {
+        "hotel_id": "126478128",
+        "hotel_name": "Amritara Serenity,100 mts from Salaulim Dam",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=126478128"
+    },
+    {
+        "hotel_id": "763717",
+        "hotel_name": "Saiesh International Hotel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=763717"
+    },
+    {
+        "hotel_id": "132682410",
+        "hotel_name": "FabHotel JM Residency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132682410"
+    },
+    {
+        "hotel_id": "125230327",
+        "hotel_name": "Star Moon Villa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125230327"
+    },
+    {
+        "hotel_id": "124751558",
+        "hotel_name": "Cozy Stayz",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124751558"
+    },
+    {
+        "hotel_id": "134552230",
+        "hotel_name": "Stay Villa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134552230"
+    },
+    {
+        "hotel_id": "3123190",
+        "hotel_name": "Alagoa Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3123190"
+    },
+    {
+        "hotel_id": "120241258",
+        "hotel_name": "Apricot Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=120241258"
+    },
+    {
+        "hotel_id": "124573852",
+        "hotel_name": "Casa Bella Vita",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124573852"
+    },
+    {
+        "hotel_id": "9710923",
+        "hotel_name": "Hotel Shree Damodar Regency",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9710923"
+    },
+    {
+        "hotel_id": "125222394",
+        "hotel_name": "Spacious 2BHK Mountain View | Near Palolem Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=125222394"
+    },
+    {
+        "hotel_id": "114495508",
+        "hotel_name": "Grace Exotica Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114495508"
+    },
+    {
+        "hotel_id": "6313493",
+        "hotel_name": "Silver Sand Holiday Village",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=6313493"
+    },
+    {
+        "hotel_id": "128542041",
+        "hotel_name": "Ondas Do Mar Beach Resort Phase-1",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=128542041"
+    },
+    {
+        "hotel_id": "3727837",
+        "hotel_name": "Abalone Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3727837"
+    },
+    {
+        "hotel_id": "132796358",
+        "hotel_name": "Rivaba Resort by White Villa Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132796358"
+    },
+    {
+        "hotel_id": "128729097",
+        "hotel_name": "The Plix Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=128729097"
+    },
+    {
+        "hotel_id": "114784927",
+        "hotel_name": "Vintage Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114784927"
+    },
+    {
+        "hotel_id": "3638335",
+        "hotel_name": "Sea Breeze Beach Resort Candolim, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=3638335"
+    },
+    {
+        "hotel_id": "132793183",
+        "hotel_name": "Palolem Sea n' Sand Beach View",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132793183"
+    },
+    {
+        "hotel_id": "114869062",
+        "hotel_name": "Prakash Holiday Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114869062"
+    },
+    {
+        "hotel_id": "132962503",
+        "hotel_name": "Baga Grande",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132962503"
+    },
+    {
+        "hotel_id": "133147851",
+        "hotel_name": "Riverside Sanctuary",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133147851"
+    },
+    {
+        "hotel_id": "25300033",
+        "hotel_name": "Urja Resort Casablanca",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=25300033"
+    },
+    {
+        "hotel_id": "112834328",
+        "hotel_name": "Cozy 1Br with Pool - Only 1km from Candolim Beach",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=112834328"
+    },
+    {
+        "hotel_id": "124427116",
+        "hotel_name": "Villa Daffodil hosted by Masaya Stays",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=124427116"
+    },
+    {
+        "hotel_id": "10000149",
+        "hotel_name": "Hotel City Comfort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=10000149"
+    },
+    {
+        "hotel_id": "99282375",
+        "hotel_name": "Ocean White Sands Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=99282375"
+    },
+    {
+        "hotel_id": "9274107",
+        "hotel_name": "Ritchita Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9274107"
+    },
+    {
+        "hotel_id": "133584658",
+        "hotel_name": "TGF Dream Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133584658"
+    },
+    {
+        "hotel_id": "48018466",
+        "hotel_name": "Sai Residency Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=48018466"
+    },
+    {
+        "hotel_id": "114596272",
+        "hotel_name": "Suchi's Villa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=114596272"
+    },
+    {
+        "hotel_id": "130039300",
+        "hotel_name": "Brij Paraiso Saligao, Goa | An Indo-Portuguese Villa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=130039300"
+    },
+    {
+        "hotel_id": "24259997",
+        "hotel_name": "Rivasa Emerald Calangute",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=24259997"
+    },
+    {
+        "hotel_id": "134339182",
+        "hotel_name": "Reev's Homestay, Luxury 2 Bedroom apartment",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134339182"
+    },
+    {
+        "hotel_id": "23963701",
+        "hotel_name": "Creek Hotel - Panaji",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=23963701"
+    },
+    {
+        "hotel_id": "131678476",
+        "hotel_name": "Evoke Express Candolim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=131678476"
+    },
+    {
+        "hotel_id": "95745370",
+        "hotel_name": "W.S Beach Resort & Spa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=95745370"
+    },
+    {
+        "hotel_id": "132634477",
+        "hotel_name": "Whispering Palm Parra",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132634477"
+    },
+    {
+        "hotel_id": "103071348",
+        "hotel_name": "12 Monks Hostel",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=103071348"
+    },
+    {
+        "hotel_id": "9494090",
+        "hotel_name": "Crystall Goa Palolem",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=9494090"
+    },
+    {
+        "hotel_id": "132792286",
+        "hotel_name": "Amã Stays & Trails Mudita Estates, Goa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132792286"
+    },
+    {
+        "hotel_id": "132795803",
+        "hotel_name": "El Tesoro-II J3",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132795803"
+    },
+    {
+        "hotel_id": "110236608",
+        "hotel_name": "Diabnb",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=110236608"
+    },
+    {
+        "hotel_id": "113560986",
+        "hotel_name": "Babiz Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=113560986"
+    },
+    {
+        "hotel_id": "133279242",
+        "hotel_name": "Riverside Farm & Homestay",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133279242"
+    },
+    {
+        "hotel_id": "106827090",
+        "hotel_name": "Jacks Calangute Place",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=106827090"
+    },
+    {
+        "hotel_id": "764270",
+        "hotel_name": "Hotel Manvin's",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=764270"
+    },
+    {
+        "hotel_id": "64972594",
+        "hotel_name": "Hotel Sona",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=64972594"
+    },
+    {
+        "hotel_id": "104097915",
+        "hotel_name": "Piccolo Dreams",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=104097915"
+    },
+    {
+        "hotel_id": "133461122",
+        "hotel_name": "Redwings Studio",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=133461122"
+    },
+    {
+        "hotel_id": "112327491",
+        "hotel_name": "Shradha Luxury Room",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=112327491"
+    },
+    {
+        "hotel_id": "57630641",
+        "hotel_name": "Coco Homes",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=57630641"
+    },
+    {
+        "hotel_id": "132685998",
+        "hotel_name": "Via Dewa",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132685998"
+    },
+    {
+        "hotel_id": "129340355",
+        "hotel_name": "Laxmi Empire Guest House",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=129340355"
+    },
+    {
+        "hotel_id": "132791677",
+        "hotel_name": "Maharaja Agrashen Bhawan",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=132791677"
+    },
+    {
+        "hotel_id": "4347990",
+        "hotel_name": "Peravel Beach Holiday Home",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4347990"
+    },
+    {
+        "hotel_id": "23010852",
+        "hotel_name": "Manvin's Inn",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=23010852"
+    },
+    {
+        "hotel_id": "1014049",
+        "hotel_name": "Rahi Coral Beach Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=1014049"
+    },
+    {
+        "hotel_id": "127366993",
+        "hotel_name": "Cali Stays & Cafe By the Bay",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=127366993"
+    },
+    {
+        "hotel_id": "129800297",
+        "hotel_name": "Mariana By the Pool Benaulim",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=129800297"
+    },
+    {
+        "hotel_id": "4970895",
+        "hotel_name": "Senhor Angelo Resort",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=4970895"
+    },
+    {
+        "hotel_id": "64931939",
+        "hotel_name": "Maior Roma by Jolly Jolly Lester",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=64931939"
+    },
+    {
+        "hotel_id": "134746247",
+        "hotel_name": "Marina Villas by The Plix",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=134746247"
+    },
+    {
+        "hotel_id": "111885312",
+        "hotel_name": "Bloom Boutique Baga",
+        "hotel_url": "https://in.trip.com/hotels/detail/?hotelId=111885312"
+    }
+]
